@@ -24,6 +24,11 @@
   .word{font-family:"Cormorant",serif; font-weight:500; font-size:34px; color:var(--clay); line-height:1}
   h1{font-size:24px; letter-spacing:-.02em; margin:14px 0 4px}
   .meta{color:var(--fg3); font-size:13px}
+  nav.links{display:flex; flex-wrap:wrap; gap:6px 16px; margin:12px 0 4px; font-size:14px}
+  nav.links a{color:var(--fg2); text-decoration:none}
+  nav.links a:hover{color:var(--clay)}
+  nav.links a[aria-current="page"]{color:var(--clay); font-weight:600}
+  footer a{color:var(--fg2)}
   .box{background:var(--sand); border-radius:12px; padding:12px 16px; font-size:14px; color:var(--ink); margin:14px 0}
   nav.toc{background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:14px 18px; margin:18px 0 28px; font-size:14px}
   nav.toc b{display:block; margin-bottom:6px}
@@ -51,6 +56,11 @@
     <div class="word">cloref</div>
     <h1>개인정보처리방침</h1>
     <div class="meta">버전 1.0 · 시행일: 2026-12-07</div>
+    <nav class="links" aria-label="문서">
+      <a href="./" aria-current="page">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="https://ppidol.lovable.app" target="_blank" rel="noopener">개발자 페이지 ↗</a>
+    </nav>
   </header>
 
   <p>cloref 운영자(이하 “운영자”)는 「개인정보 보호법」 등 관련 법령을 준수하며, 이용자의 개인정보와 권익을 보호하기 위해 다음과 같이 개인정보처리방침을 수립·공개합니다. cloref(이하 “서비스”)는 옷장 디지털 관리, 날씨·체형·색 조합 기반 코디 추천, 마네킹 코디 제작, 코디 공유(소셜) 기능을 제공하는 모바일 앱입니다.</p>
@@ -251,6 +261,7 @@
     <tr><td>운영 주체</td><td>개인 개발자(비사업자) — 사업자등록번호 해당 없음</td></tr>
     <tr><td>개인정보 보호책임자</td><td>삐돌최</td></tr>
     <tr><td>연락처</td><td><a href="mailto:chl6034@gmail.com">chl6034@gmail.com</a></td></tr>
+    <tr><td>개발자 페이지</td><td><a href="https://ppidol.lovable.app" target="_blank" rel="noopener">ppidol.lovable.app</a></td></tr>
   </table></div>
   <p class="muted">개인정보 보호 관련 문의·불만·피해구제는 위 연락처로 접수할 수 있습니다.</p>
 
@@ -277,7 +288,7 @@
 
   <footer>
     부칙) 이 방침은 2026-12-07부터 시행합니다.<br/>
-    © 2026 cloref.
+    <a href="terms.html">이용약관</a> · <a href="https://ppidol.lovable.app" target="_blank" rel="noopener">개발자 페이지</a> · © 2026 cloref.
   </footer>
 </div>
 </body>
